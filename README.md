@@ -27,6 +27,11 @@ The Euclidean norm is the pointwise norm on Rⁿ. All measure estimates below us
 
 
 [Stein_Book_2_Seven_Manuscripts_DOCX.zip](https://github.com/user-attachments/files/35943941/Stein_Book_2_Seven_Manuscripts_DOCX.zip)
+
+
+
+
+
 [Stein_Book_A_Seven_Manuscripts_DOCX.zip](https://github.com/user-attachments/files/35943940/Stein_Book_A_Seven_Manuscripts_DOCX.zip)
 
 😎😎🏆Fresh with spring ideas of a well desing optimized platform under the attached file , as:-
